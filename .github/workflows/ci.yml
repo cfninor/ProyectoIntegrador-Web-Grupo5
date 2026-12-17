@@ -102,7 +102,7 @@ jobs:
           path: coverage
       - name: Análisis en SonarQube Cloud
         if: env.SONAR_TOKEN != ''
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
 
   # Único check obligatorio en la regla de protección de main.
   ci-gate:
